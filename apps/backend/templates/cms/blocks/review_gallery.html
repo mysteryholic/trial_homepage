@@ -1,0 +1,2 @@
+{% load wagtailimages_tags %}<h2>{{ value.title }}</h2><div class="review-grid">{% for review in value.reviews %}<article class="card">{% if review.image %}{% image review.image fill-500x500 as image %}<img src="{{ image.url }}" alt="">{% endif %}<p>{{ review.text }}</p><strong>{{ review.author }} · {{ review.rating }}/5</strong></article>{% endfor %}</div>
+

@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% load wagtailcore_tags %}
+{% block content %}{% for block in page.body %}<section class="stream-block">{% include_block block %}</section>{% endfor %}{% endblock %}
+

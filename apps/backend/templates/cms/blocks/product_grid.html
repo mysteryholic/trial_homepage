@@ -1,0 +1,7 @@
+{% load shop_tags %}{% products_for_block value as products %}
+{% if value.title %}<h2>{{ value.title }}</h2>{% endif %}
+<div class="product-grid">{% for product in products %}<article class="card">
+  {% with media=product.primary_media %}{% if media.file %}<img src="{{ media.file.url }}" alt="{{ media.alt_text }}">{% endif %}{% endwith %}
+  <small>{{ product.category.name }}</small><h3>{{ product.name }}</h3><strong>{{ product.price }}원</strong>
+</article>{% empty %}<p>조건에 맞는 상품이 없습니다.</p>{% endfor %}</div>
+

@@ -1,0 +1,3 @@
+{% load wagtailimages_tags %}{% image value.image max-1600x1200 as image %}
+<figure style="{% if value.full_width %}width:100%{% else %}max-width:900px;margin:auto{% endif %}"><img src="{{ image.url }}" alt="{{ image.alt }}" style="width:100%;border-radius:20px">{% if value.caption %}<figcaption>{{ value.caption }}</figcaption>{% endif %}</figure>
+

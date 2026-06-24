@@ -1,0 +1,2 @@
+{% load wagtailcore_tags wagtailimages_tags %}<div class="two-column">{% for column in value.values %}<div>{% for block in column %}{% if block.block_type == "image" %}{% image block.value max-900x700 as image %}<img src="{{ image.url }}" alt="" style="width:100%;border-radius:18px">{% else %}{% include_block block %}{% endif %}{% endfor %}</div>{% endfor %}</div>
+

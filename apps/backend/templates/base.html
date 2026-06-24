@@ -1,0 +1,28 @@
+{% load static wagtailcore_tags %}
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}{{ page.title|default:"포우앤코" }}{% endblock %}</title>
+  <style>
+    :root{--ink:#21302a;--muted:#68756f;--cream:#f7f3e8;--green:#2e6a4c;--line:#dfe6df}
+    *{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+    a{color:inherit}.site-header{padding:18px 5vw;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+    .page-shell{max-width:1200px;margin:auto;padding:0 24px}.stream-block{margin:56px 0}
+    .hero{min-height:440px;border-radius:28px;padding:64px;display:grid;align-content:center;background:var(--cream);background-size:cover;background-position:center}
+    .hero h1{font-size:clamp(40px,7vw,76px);line-height:1.05;max-width:760px;margin:8px 0}
+    .button{display:inline-block;padding:13px 20px;border-radius:999px;background:var(--green);color:white;text-decoration:none}
+    .product-grid,.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+    .card{border:1px solid var(--line);border-radius:18px;padding:18px;overflow:hidden}.card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+    .two-column{display:grid;grid-template-columns:1fr 1fr;gap:28px}.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+    footer{margin-top:80px;padding:40px 5vw;background:#17231e;color:white}@media(max-width:700px){.hero{padding:36px}.two-column{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><strong>포우앤코</strong><span>관리자 미리보기</span></header>
+  <main class="page-shell">{% block content %}{% endblock %}</main>
+  <footer>반려동물과 사람의 평범한 하루를 조금 더 다정하게.</footer>
+</body>
+</html>
+

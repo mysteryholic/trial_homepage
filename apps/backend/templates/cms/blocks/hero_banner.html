@@ -1,0 +1,7 @@
+{% load wagtailimages_tags %}
+{% if value.image %}{% image value.image max-1600x900 as hero_image %}{% endif %}
+<div class="hero" {% if hero_image %}style="background-image:linear-gradient(90deg,rgba(247,243,232,.94),rgba(247,243,232,.2)),url('{{ hero_image.url }}')"{% endif %}>
+  <small>{{ value.eyebrow }}</small><h1>{{ value.title }}</h1><p>{{ value.subtitle }}</p>
+  {% if value.button_url %}<p><a class="button" href="{{ value.button_url }}">{{ value.button_label|default:"자세히 보기" }}</a></p>{% endif %}
+</div>
+

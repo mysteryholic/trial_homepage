@@ -1,0 +1,2 @@
+{% load wagtailimages_tags %}<article class="card">{% if value.image %}{% image value.image fill-900x500 as image %}<img src="{{ image.url }}" alt="">{% endif %}<small>{{ value.badge }}</small><h2>{{ value.title }}</h2><p>{{ value.text }}</p>{% if value.link_url %}<a href="{{ value.link_url }}">프로모션 보기 →</a>{% endif %}</article>
+

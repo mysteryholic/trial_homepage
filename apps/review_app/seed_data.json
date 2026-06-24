@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {"id": 1, "name": "의류 굿즈", "slug": "apparel", "description": "편안한 산책 옷", "product_count": 2},
+    {"id": 2, "name": "텀블러/컵 굿즈", "slug": "drinkware", "description": "매일 쓰는 컵", "product_count": 2},
+    {"id": 3, "name": "가방 굿즈", "slug": "bags", "description": "가벼운 산책 가방", "product_count": 2}
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "포근한 산책 스웨트셔츠",
+      "slug": "walk-sweatshirt",
+      "product_type": "options",
+      "short_description": "사람과 반려동물이 함께 입는 편안한 스웨트셔츠",
+      "description": "소재와 사용성을 꼼꼼히 살핀 데모 상품입니다.",
+      "price": 59000,
+      "compare_at_price": 67000,
+      "is_best": true,
+      "is_featured": false,
+      "category": {"id": 1, "name": "의류 굿즈", "slug": "apparel", "description": "", "product_count": 2},
+      "primary_image": null,
+      "media": [],
+      "variants": [{"id": 1, "sku": "DEMO-001", "name": "크림 / M", "options": {"color": "크림", "size": "M"}, "stock_qty": 30, "selling_price": 59000}]
+    },
+    {
+      "id": 2,
+      "name": "매일 함께 텀블러",
+      "slug": "daily-tumbler",
+      "product_type": "options",
+      "short_description": "손에 편안하게 잡히는 데일리 텀블러",
+      "description": "차분한 컬러와 간결한 그래픽을 적용했습니다.",
+      "price": 28000,
+      "compare_at_price": null,
+      "is_best": true,
+      "is_featured": true,
+      "category": {"id": 2, "name": "텀블러/컵 굿즈", "slug": "drinkware", "description": "", "product_count": 2},
+      "primary_image": null,
+      "media": [{"id": 2, "media_type": "youtube", "url": null, "youtube_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "alt_text": "", "is_primary": false}],
+      "variants": [{"id": 2, "sku": "DEMO-002", "name": "세이지", "options": {"color": "세이지"}, "stock_qty": 18, "selling_price": 28000}]
+    },
+    {
+      "id": 3,
+      "name": "가벼운 데일리 토트",
+      "slug": "daily-tote",
+      "product_type": "standard",
+      "short_description": "산책 준비물을 넉넉히 담는 토트",
+      "description": "가볍고 세탁이 쉬운 데모 상품입니다.",
+      "price": 34000,
+      "compare_at_price": 42000,
+      "is_best": true,
+      "is_featured": false,
+      "category": {"id": 3, "name": "가방 굿즈", "slug": "bags", "description": "", "product_count": 2},
+      "primary_image": null,
+      "media": [],
+      "variants": [{"id": 3, "sku": "DEMO-003", "name": "기본 옵션", "options": {}, "stock_qty": 30, "selling_price": 34000}]
+    }
+  ],
+  "reviews": [
+    {"author": "콩이네", "rating": 5, "text": "산책 가방으로 매일 잘 쓰고 있어요."},
+    {"author": "보리네", "rating": 5, "text": "포장이 다정해서 선물하기 좋았습니다."}
+  ]
+}
+
